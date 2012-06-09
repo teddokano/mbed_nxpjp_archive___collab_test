@@ -7,6 +7,6 @@ int main() {
         myled = 1;
         wait(0.5);
         myled = 0;
-        wait(0.5);
+        wait(0.7);
     }
 }
